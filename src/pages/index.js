@@ -42,7 +42,7 @@ export default function IndexPage({ data }) {
                 <div className="hp-container">
                     <div className="loader">
                         <div className="container">
-                            <p>© 2023 Austen Ezzell</p>
+                            <p>© 2024 Austen Ezzell</p>
                         </div>
                     </div>
                     <section className="main-content">
@@ -76,7 +76,7 @@ export default function IndexPage({ data }) {
                                                 <div className="key-art container">
                                                     <div className={ project.keyArtAspectRatio }>
                                                     { project.keyArtVideo ? <video autoPlay muted playsInline loop><source src={ project.keyArtVideo } type="video/mp4" /></video> : null }
-                                                    { !project.keyArtVideo ? <Img fluid={ project.keyArt.childImageSharp.fluid }/> : null }
+                                                    { !project.keyArtVideo && project.keyArt ? <Img fluid={ project.keyArt.childImageSharp.fluid }/> : null }
                                                     </div>
                                                 </div>
                                                 </Link>
@@ -137,6 +137,6 @@ export const query = graphql`
         description
         date
       }
-    }    
+    }
   }
 `

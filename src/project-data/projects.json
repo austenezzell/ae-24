@@ -28,7 +28,6 @@
                 "video": ""
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/gogoro_3.mp4"
             },             
@@ -158,27 +157,22 @@
         ],
         "assets": [
             {
-                "asset": "",
                 "class": "full",
                 "video": "/rc_0.mp4"
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/rc_1.mp4"
-            },    
+            },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/rc_2.mp4"
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/rc_3.mp4"
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/rc_4.mp4"
             },
@@ -284,7 +278,6 @@
         "slug": "hank-pdx",
         "date": "2019",
         "title": "Hank PDX",
-        "keyArt": "",
         "keyArtVideo": "/hank_0.mp4",
         "keyArtAspectRatio": "landscape",
         "description": "We partnered with the Portland Art Museum to promote Hank Willis Thomas’ upcoming exhibition All Things Being Equal.",
@@ -316,7 +309,6 @@
         ],
         "assets": [
             {
-                "asset": "",
                 "class": "full",
                 "video": "/hank_0.mp4"
             },  
@@ -326,12 +318,10 @@
                 "video": ""
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "https://player.vimeo.com/external/365626808.hd.mp4?s=54344f281ab2ee21649e5a62d05f78ceee4dcee3&profile_id=175"
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "https://player.vimeo.com/external/365111331.hd.mp4?s=8824d0e9b078367a7c4d30ca9ebc594585b2f6cc&profile_id=174"
             },
@@ -451,7 +441,6 @@
                 "video": ""
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/nextbit_1.mp4"
             },
@@ -511,7 +500,6 @@
                 "video": ""
             },
             {
-                "asset": "",
                 "class": "full",
                 "video": "/nextbit_13.mp4"
             },
