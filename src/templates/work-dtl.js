@@ -59,7 +59,7 @@ export default function workDtls({ data }) {
                                     <h3>Team</h3>
                                     <ul>
                                         { team.map((ic, index) => {
-                                            return <li key={ index }>{ ic.link ? <a href={ ic.link }>{ ic.person }</a> : ic.person }</li>
+                                            return <li key={ index }>{ ic.link ? <a target="_blank" rel="noopener" href={ ic.link }>{ ic.person }</a> : ic.person }</li>
                                         })}                        
                                     </ul>
                                 </div>

@@ -94,7 +94,7 @@ export default function IndexPage({ data }) {
                                     <p>This site is always in beta. I make it an annual ritual to re-design, learn new technologies, and push myself in new directions. I'm a big fan of Figma, gatsby, p5, and designing in the browser. The font is Everett (not named after my son but partially selected for this reason) by Nolan Paparelli.</p>
 
                                     <h3>Portfolios past</h3>
-                                    <p className="sm-type"><a href="http://2022.austenezzell.com/">2022</a>, <a href="http://2021.austenezzell.com/">2021</a>, <a href="http://2018.austenezzell.com/">2018</a>, <a href="http://2017.austenezzell.com/">2017</a>, <a href="http://2016.austenezzell.com/">2016</a>, <a href="http://2015.austenezzell.com/">2015</a>, <a href="http://2014.austenezzell.com/">2014</a>, <a href="http://2013.austenezzell.com/">2013</a>. Older versions lost.</p>
+                                    <p className="sm-type"><a target="_blank" rel="noopener" href="http://2022.austenezzell.com/">2022</a>, <a target="_blank" rel="noopener" href="http://2021.austenezzell.com/">2021</a>, <a target="_blank" rel="noopener" href="http://2018.austenezzell.com/">2018</a>, <a target="_blank" rel="noopener" href="http://2017.austenezzell.com/">2017</a>, <a target="_blank" rel="noopener" href="http://2016.austenezzell.com/">2016</a>, <a target="_blank" rel="noopener" href="http://2015.austenezzell.com/">2015</a>, <a target="_blank" rel="noopener" href="http://2014.austenezzell.com/">2014</a>, <a target="_blank" rel="noopener" href="http://2013.austenezzell.com/">2013</a>. Older versions lost.</p>
                                 </div>
                             
                             </div>

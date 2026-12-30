@@ -16,13 +16,13 @@ const footer = () => {
             <div className='links-1 footer-links'>
                 <ul>
                     <li><a href="mailto:austenezzell@gmail.com">Email</a></li>
-                    <li><a href="https://www.are.na/austen-ezzell">Are.na</a></li>
+                    <li><a target="_blank" rel="noopener" href="https://www.are.na/austen-ezzell">Are.na</a></li>
                 </ul>                    
             </div>
             <div className='links-2  footer-links'>
                 <ul>
-                    <li><a href="https://www.linkedin.com/in/austenezzell/">LinkedIn</a></li>
-                    <li><a href="https://www.instagram.com/a.ezzy/">Instagram</a></li>
+                    <li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/austenezzell/">LinkedIn</a></li>
+                    <li><a target="_blank" rel="noopener" href="https://www.instagram.com/a.ezzy/">Instagram</a></li>
                 </ul>                    
             </div>
         </footer> 
